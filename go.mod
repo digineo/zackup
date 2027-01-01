@@ -17,7 +17,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	github.com/tidwall/match v1.2.0
-	github.com/x-cray/logrus-prefixed-formatter v0.5.2
+	github.com/x-cray/logrus-prefixed-formatter v0.5.3
 	golang.org/x/crypto v0.57.0 // indirect
 	golang.org/x/sys v0.48.0
 	golang.org/x/term v0.46.0 // indirect
